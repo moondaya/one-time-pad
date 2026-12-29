@@ -1,0 +1,13 @@
+# Python / editors
+.venv*/
+__pycache__/
+*.pyc
+.vscode/
+
+# Never publish real keys (the example key is only for the demo)
+*.key
+!examples/*.key
+
+# Reports and papers are not part of the code
+*.docx
+*.pdf

@@ -1,0 +1,11 @@
+The One-Time Pad
+
+The one-time pad is a simple cipher with a strong promise. The message is written as a row of bits, and a key of the same length is placed below it. Each pair of bits is combined with the XOR operation: equal bits give 0, and different bits give 1. The receiver has the same key and repeats the operation, and the message appears again.
+
+The name comes from paper. In the early twentieth century, secret keys were printed on small pads. The sender used the top sheet for one message, tore it off and destroyed it. The receiver did the same with an identical pad, so every page was used only once.
+
+If the key is truly random, as long as the message, secret and never used again, the cipher cannot be broken. For any secret text, every message of the same length is possible, because some key would produce it. Even unlimited computing power does not help an attacker choose the right one.
+
+The promise fails when a rule is broken. A key that comes from a short password can be guessed. A key that is used for two messages cancels out when the two secret texts are combined, and patterns of both messages begin to appear.
+
+The hard part is therefore not the calculation but the key. Both people need the same long random key, and it must reach them safely. This is why one-time pads are rare in daily life, and why modern systems usually prefer ciphers with short keys.

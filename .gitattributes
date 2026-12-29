@@ -1,0 +1,4 @@
+# Keep example files byte for byte the same on every system
+examples/* -text
+*.otp binary
+*.key binary
